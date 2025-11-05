@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MemoriaGua</string>
+    <string name="title_activity_card_adapter">CardAdapter</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string-array name="guarani_words">
+        <item>Yvoty</item>
+        <item>Karai</item>
+        <item>Jagua</item>
+        <item>Ysapy</item>
+        <item>Ka’a</item>
+    </string-array>
+
+    <string-array name="spanish_words">
+        <item>Flor</item>
+        <item>Señor</item>
+        <item>Perro</item>
+        <item>Rocío</item>
+        <item>Hierba</item>
+    </string-array>
+
+</resources>
